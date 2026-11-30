@@ -22,6 +22,7 @@
 ## Sprint 3 — OpenSEO adapter
 - [x] Add a source-attributed reusable OpenSEO skill and ChatGPT usage guide.
 - [x] Document personal plugin link, local Docker configuration, limitations, and credential hygiene.
+- [x] Add read-only local Docker diagnostics without exposing credentials or modifying volumes.
 - [ ] Repair standalone Docker runtime startup and verify health endpoint and admin login.
 - [ ] Validate actual OpenSEO research from an authorized site with connected provider access.
 

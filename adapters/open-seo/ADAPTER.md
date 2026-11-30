@@ -23,6 +23,14 @@ docker compose logs --tail 100 init runtime storage web
 curl -f http://localhost:8032/api/health
 ```
 
+For a read-only diagnostic, from a checkout of this adapter repository run:
+
+```sh
+bash scripts/diagnose-open-seo.sh "$HOME/Development/open-seo-local"
+```
+
+You can override the port using `OPENSEO_PORT=8032`. The script checks only this Compose stack, shows the HTTP status and summarizes known error signatures without printing raw logs, API keys, or environment variables. It does not restart, pull, migrate, or delete containers. **A successful health check is not a substitute for verifying administrator login and an actual workflow.**
+
 The last observed deployment had a **startup failure**, with runtime lease self-fencing and no successful health response. Do not mark the deployment ready until the health endpoint returns successfully and login is tested. Preserve all volumes and secrets while troubleshooting.
 
 ## Limitations

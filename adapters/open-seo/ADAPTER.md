@@ -31,3 +31,17 @@ The last observed deployment had a **startup failure**, with runtime lease self-
 - A personal ChatGPT plugin was created separately; editing this repository does **not** automatically update that installed plugin. Publish plugin updates through the supported plugin update workflow.
 - `localhost` MCP is only reachable on the host; remote clients require a secure authenticated HTTPS connection.
 - Provider keys are required for many live SEO capabilities; store them outside Git.
+
+## White-label readiness (foundation only)
+
+A first portable customer branding contract is in [branding/example.json](branding/example.json).
+Run `python3 adapters/open-seo/branding/validate_brand.py adapters/open-seo/branding/example.json`
+before provisioning a tenant. Tests cover validation, unsupported keys, HTTPS raster assets,
+hostnames and WCAG AA contrast. Do not put secrets or customer personal data in this file.
+
+**Not yet integrated:** this file does not alter the upstream OpenSEO interface, authentication,
+email templates or reports. The upstream container is not modified. Before advertising a fully
+white-label product, implement customer branding in an owned UI/integration layer (or supported
+upstream configuration), test every customer-facing surface, preserve license attribution and
+verify settings survive restart and upgrade. Maintain tenant-specific asset storage and avoid
+leaking identifiers or branding between accounts.

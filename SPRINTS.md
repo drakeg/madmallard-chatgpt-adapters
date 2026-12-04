@@ -22,7 +22,10 @@
 ## Sprint 3 — OpenSEO adapter
 - [x] Add a source-attributed reusable OpenSEO skill and ChatGPT usage guide.
 - [x] Document personal plugin link, local Docker configuration, limitations, and credential hygiene.
-- [ ] Repair standalone Docker runtime startup and verify health endpoint and admin login.
+- [x] Restart local standalone Docker stack and verify HTTP 200 health endpoint (2026-12-03); login and durability unverified.
+- [x] Implement portable customer brand configuration validator and six unit tests (white-label foundation).
+- [ ] Integrate branding into owned customer-facing UI, authentication, emails and report exports; verify tenant isolation and upgrade persistence.
+- [ ] Verify admin account creation/login and sustained standalone runtime stability.
 - [ ] Validate actual OpenSEO research from an authorized site with connected provider access.
 
 ## Sprint 4 — Mobbin design research adapter

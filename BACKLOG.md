@@ -64,3 +64,11 @@
 
 - [ ] Run independent positive/negative trigger evaluations for AutoSwagger ChatGPT plugin.
 - [ ] Build self-contained OpenAPI local fixture to test findings with no live external targets.
+
+## OpenSEO white-label integration (2026-12-03)
+- [x] Add reusable customer branding contract and stdlib validator with unit tests.
+- [ ] P0: Verify runtime stays healthy; test browser login and persistent storage.
+- [ ] P1: Identify upstream theming/API capabilities and implement a real branded customer UI; do not confuse config validation with runtime branding.
+- [ ] P1: Verify customer-specific login, reports, emails, PDF/CSV exports, and favicon/domain without cross-tenant leakage.
+- [ ] P1: Add end-to-end screenshot and upgrade-persistence tests; preserve MIT attribution and notices.
+- [ ] P2: GUI branding editor with file upload, previews, contrast checks and rollback.

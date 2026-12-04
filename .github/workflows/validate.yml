@@ -15,6 +15,8 @@ jobs:
           test -f scripts/install-scroll-craft.sh
       - name: Skill Creator static tests
         run: python3 -m unittest discover -s tests -p 'test_skill_creator.py'
+      - name: OpenSEO white-label contract tests
+        run: python3 -m unittest discover -s tests -p 'test_open_seo_branding.py'
       - name: AutoSwagger skill static tests
         run: python3 -m unittest discover -s tests -p 'test_autoswagger_skill.py'
       - name: OpenSEO skill static tests

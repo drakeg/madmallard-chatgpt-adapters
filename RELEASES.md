@@ -50,3 +50,5 @@ Version and tagged release will be recorded when verified. Do not claim a releas
 
 - Unreleased (2026-11-27): Skill Creator library reference intake for existing AlignUI and MIT coss ui; Creative Studio can evaluate coss/Base UI against AlignUI/Radix and other established libraries without stacking or rebranding.
 - Unreleased: AutoSwagger authorized API exposure review adapter and private plugin package (BSD-3-Clause upstream attribution).
+
+- Unreleased (2026-12-03): Add tested OpenSEO customer branding contract; local Docker health restored (not a published OpenSEO white-label feature).

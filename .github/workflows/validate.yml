@@ -19,12 +19,16 @@ jobs:
         run: python3 -m unittest discover -s tests -p 'test_open_seo_branding.py'
       - name: AutoSwagger skill static tests
         run: python3 -m unittest discover -s tests -p 'test_autoswagger_skill.py'
+      - name: OpenSEO skill static tests
+        run: python3 -m unittest discover -s tests -p 'test_open_seo_skill.py'
       - name: Taste Design static tests
         run: python3 -m unittest discover -s tests -p 'test_taste_design.py'
       - name: Terraform skill static tests
         run: python3 -m unittest discover -s tests -p 'test_terraform_skill.py'
       - name: Shell syntax
-        run: bash -n scripts/install-scroll-craft.sh
+        run: |
+          bash -n scripts/install-scroll-craft.sh
+          bash -n scripts/diagnose-open-seo.sh
       - name: Basic adapter checks
         run: |
           grep -q 'https://github.com/nateherkai/scroll-craft' adapters/scroll-craft/ADAPTER.md

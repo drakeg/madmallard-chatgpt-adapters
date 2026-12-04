@@ -22,6 +22,7 @@
 ## Sprint 3 — OpenSEO adapter
 - [x] Add a source-attributed reusable OpenSEO skill and ChatGPT usage guide.
 - [x] Document personal plugin link, local Docker configuration, limitations, and credential hygiene.
+- [x] Add read-only local Docker diagnostics without exposing credentials or modifying volumes.
 - [x] Restart local standalone Docker stack and verify HTTP 200 health endpoint (2026-12-03); login and durability unverified.
 - [x] Implement portable customer brand configuration validator and six unit tests (white-label foundation).
 - [ ] Integrate branding into owned customer-facing UI, authentication, emails and report exports; verify tenant isolation and upgrade persistence.
@@ -124,6 +125,12 @@
 - [x] Add documentation, conflict/brand safeguards and evaluation prompts.
 - [ ] Execute real installed-skill triggering and browser tests for each selection route.
 
+## Skill Creator and Creative Studio — coss/AlignUI sources (2026-11-27)
+- [x] Confirm existing AlignUI integration to avoid duplicate skills.
+- [x] Review coss ui official skill, Base UI design, modern vs Origin components and MIT source license.
+- [x] Add vetted library intake guidance to Skill Creator and conditional routing to Creative Studio.
+- [x] Add positive/negative evaluation fixtures and documentation.
+- [ ] Test real skill triggering and a Base UI component workflow in a React app.
 ## AutoSwagger skill adapter — 2026-11-28
 - [x] Review upstream tool, scope, license and risky flags.
 - [x] Create focused ChatGPT plugin skill and evaluation fixtures.

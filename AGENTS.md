@@ -19,3 +19,5 @@
 - Ant Design is an optional React component library, not the default site template. Compare fit, React/antd compatibility, cost and current component systems first. Preserve Taste/Owl authority and approved product identity; favor official component APIs and token customization; never claim CLI/test results without running them.
 
 - Choose UI libraries by actual application needs and dependencies: daisyUI for cross-framework Tailwind, AlignUI free Base for owned React/Tailwind source, HeroUI for compatible React 19/Tailwind 4, Ant Design for enterprise React CRUD. Preserve current working library; avoid stacking. AlignUI Pro requires separately licensed approval. Verify actual brand and UX behavior.
+
+- Do not implement customer application functionality (branding runtimes, business APIs, dashboards, tenant databases, document generation) inside this ChatGPT adapter repository. Use the dedicated application repository; adapter-only configuration and tooling may remain here.

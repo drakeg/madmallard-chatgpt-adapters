@@ -40,16 +40,6 @@ The last observed deployment had a **startup failure**, with runtime lease self-
 - `localhost` MCP is only reachable on the host; remote clients require a secure authenticated HTTPS connection.
 - Provider keys are required for many live SEO capabilities; store them outside Git.
 
-## White-label readiness (foundation only)
+## Application development boundary
 
-A first portable customer branding contract is in [branding/example.json](branding/example.json).
-Run `python3 adapters/open-seo/branding/validate_brand.py adapters/open-seo/branding/example.json`
-before provisioning a tenant. Tests cover validation, unsupported keys, HTTPS raster assets,
-hostnames and WCAG AA contrast. Do not put secrets or customer personal data in this file.
-
-**Not yet integrated:** this file does not alter the upstream OpenSEO interface, authentication,
-email templates or reports. The upstream container is not modified. Before advertising a fully
-white-label product, implement customer branding in an owned UI/integration layer (or supported
-upstream configuration), test every customer-facing surface, preserve license attribution and
-verify settings survive restart and upgrade. Maintain tenant-specific asset storage and avoid
-leaking identifiers or branding between accounts.
+OpenSEO application branding, tenant settings, dashboards, report rendering and customer-facing code belong in the independent application repository [Mad Mallard OpenSEO](https://github.com/drakeg/madmallard-openseo), **not** this ChatGPT adapter library. Keep only ChatGPT integration skill instructions and read-only local diagnostic helpers here.

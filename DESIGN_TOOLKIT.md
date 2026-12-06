@@ -74,3 +74,7 @@ version and invoke the installer explicitly with `python3.13`.
 ## Avoid AI Design
 
 Use [the adapter](adapters/avoid-ai-design/ADAPTER.md) as an optional final quality gate for frontend projects. Detect-only or rewrite; preserve approved brand, existing component contracts and accessibility. Distinct from Creative Studio orchestration.
+
+
+## Design Craft
+Use [Design Craft](adapters/design-craft/SKILL.md) for system-first component validation, asset separation and final visual QA. No Greenlight dependency.

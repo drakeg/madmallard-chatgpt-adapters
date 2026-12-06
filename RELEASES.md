@@ -54,3 +54,7 @@ Version and tagged release will be recorded when verified. Do not claim a releas
 
 ## Avoid AI Design adapter v0.1.0 — 2026-12-06
 - Initial ChatGPT adaptation of upstream v0.5.0; private plugin created. No scanner execution or independent trigger benchmark claimed.
+
+
+## Design Craft v0.1.0 — 2026-12-06
+- Original system-first production workflow and Creative Studio integration; no external runtime dependency.

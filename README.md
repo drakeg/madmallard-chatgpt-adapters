@@ -59,3 +59,7 @@ This repository complements [Mad Mallard Repository Standards](https://github.co
 ### Avoid AI Design
 
 [Adapter](adapters/avoid-ai-design/ADAPTER.md) · [Private ChatGPT plugin](https://chatgpt.com/plugins/plugins_6b14eed4c0b08191b5f0a45973cc350f). Context-aware first- and second-order frontend cliché audit and refinement.
+
+
+### Design Craft
+[System-first frontend production](adapters/design-craft/ADAPTER.md), integrated into Creative Studio for substantial builds and redesigns.

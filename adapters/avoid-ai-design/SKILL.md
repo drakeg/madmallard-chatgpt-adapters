@@ -1,0 +1,17 @@
+---
+name: madmallard-avoid-ai-design
+description: Audit or refine websites and frontend UI that look generic, templated or AI-generated; detect first- and second-order design clichés, preserve existing brand and functionality, and verify coherent cross-page design. Use for explicit design critiques, de-slop requests and final visual QA, not unrelated backend work.
+---
+# Avoid AI Design
+Adapted from https://github.com/funboy322/avoid-ai-design (v0.5.0, MIT, ungspirit). Use as a quality gate alongside Creative Studio, Taste, MengTo and Owl; do not replace their research or implementation workflows.
+
+## Workflow
+1. Determine scope and mode. Detect-only for audit, scan, flag-only or no-edit requests; otherwise rewrite when authorized. Inspect actual source, tokens, DESIGN.md, screenshots and sibling pages. Choose landing, marketing, dashboard, component or existing-system profile.
+2. Inspect code and rendered UI when available. Flag first-order defaults (unconsidered purple gradients, default fonts/theme, centered hero plus three cards, gradient headlines, excessive card rounding, icon boxes, generic copy) and second-order defaults (cream/terracotta, black/lime, slate or espresso/orange, sand, monochromatic palettes, uppercase mono chrome, accent headline word, gratuitous 01/02 numbering). These are contextual signals, not evidence of AI authorship. Inspect hierarchy, spacing rhythm, silhouette, palette roles, copy and repeated layout. Label evidence code-certain, rendered or inferred; never claim a render or scanner run that did not happen. Optional upstream scanner requires separately reviewed source and Node 18+; do not execute unreviewed downloads.
+3. Prioritize accessibility or functional defects first; then P0 conspicuous generic patterns, P1 systemic clichés, P2 polish. Respect intentional choices, illustrative examples and existing design contracts; no fabricated findings. In detect mode report locations, severity, evidence, and fix/keep rationale, then stop.
+4. Derive a direction from product, audience, domain artifacts and approved brand. Define purposeful palette roles, typography, layout and a single signature detail. Challenge whether the same direction would fit unrelated products; avoid replacing one cliché with another. Preserve existing tokens and component library where appropriate. For independent projects vary design identity; for multi-page work maintain one DESIGN.md contract and reusable tokens/nav/footer/type/spacing/components. Keep deployment branding configurable; no imposed Mad Mallard header.
+5. Implement proportionately: surgical changes for components/design systems, deeper restructuring for authorized standalone pages. Preserve routes, data, state, props, accessibility, claims and working flows. Avoid unnecessary dependencies; disclose additions. Do not pause for routine decisions when autonomous work is authorized.
+6. Reinspect changed source and render if available. Check mobile/desktop, keyboard/focus, contrast, reduced motion, overflow, and real workflows using available tools. Assess justification, coherence, avoidance of unchosen defaults and cross-page consistency. Do not equate a clean scan with good design. Report actual tests, gaps and remaining issues. If already strong, stop without needless restyling.
+
+## Output
+Audit findings with locations/evidence and severity; concise direction; actual changes or recommendations; verified checks and limitations. Never infer authorship from style. No unrelated redesign for backend requests.

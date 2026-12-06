@@ -54,3 +54,8 @@ This repository complements [Mad Mallard Repository Standards](https://github.co
 ## Reusable GitHub Actions
 
 **This repository is also the canonical home for Mad Mallard design-related GitHub Actions.** Use [the design toolkit guide](DESIGN_TOOLKIT.md) and [reusable actions](actions/setup-design-toolkit/action.yml). These actions install dependencies in a GitHub workflow; to install on **each of your own systems**, run the cross-platform [installer](scripts/install_design_toolkit.py) there. The installer does not alter unrelated projects or auto-register ChatGPT connections.
+
+
+### Avoid AI Design
+
+[Adapter](adapters/avoid-ai-design/ADAPTER.md) · [Private ChatGPT plugin](https://chatgpt.com/plugins/plugins_6b14eed4c0b08191b5f0a45973cc350f). Context-aware first- and second-order frontend cliché audit and refinement.

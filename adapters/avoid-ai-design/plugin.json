@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "greg@madmallards.com",
+    "name": "Greg Drake"
+  },
+  "description": "Context-aware frontend design audit and refinement skill.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Developer Tools",
+        "defaultPrompt": "Audit this frontend for generic AI design patterns and refine it.",
+        "developerName": "Greg Drake",
+        "displayName": "Mad Mallard Avoid AI Design",
+        "longDescription": "Detect first- and second-order AI design clich\u00e9s and improve UI while preserving functionality and brand.",
+        "shortDescription": "Audit and refine generic frontend design"
+      }
+    }
+  },
+  "homepage": "https://github.com/drakeg/madmallard-chatgpt-adapters",
+  "keywords": [
+    "frontend",
+    "design",
+    "UI",
+    "audit"
+  ],
+  "name": "madmallard-avoid-ai-design",
+  "version": "0.1.0"
+}

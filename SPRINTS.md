@@ -132,3 +132,7 @@
 - [x] Review upstream tool, scope, license and risky flags.
 - [x] Create focused ChatGPT plugin skill and evaluation fixtures.
 - [ ] Run real ChatGPT trigger evaluations and an authorized offline API fixture.
+
+
+## Avoid AI Design — 2026-12-06
+- Adapter, MIT notice, evaluation fixtures and private plugin v0.1.0 prepared. Independent trigger and visual tests pending.

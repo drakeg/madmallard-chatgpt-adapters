@@ -69,3 +69,8 @@ reinstalling (do not delete it if it holds user customizations).
 
 On a Mac where `python3` is still Apple's 3.9, install a supported Python
 version and invoke the installer explicitly with `python3.13`.
+
+
+## Avoid AI Design
+
+Use [the adapter](adapters/avoid-ai-design/ADAPTER.md) as an optional final quality gate for frontend projects. Detect-only or rewrite; preserve approved brand, existing component contracts and accessibility. Distinct from Creative Studio orchestration.

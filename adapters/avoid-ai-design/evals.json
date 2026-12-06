@@ -1,0 +1,32 @@
+[
+  {
+    "prompt": "Audit my generic SaaS landing page without changing code",
+    "should_trigger": true,
+    "expected_behavior": "Detection-only findings with severity and evidence; no edits."
+  },
+  {
+    "prompt": "Make this dashboard look less AI-generated",
+    "should_trigger": true,
+    "expected_behavior": "Preserve data, density, accessibility and flows; avoid generic palette swaps."
+  },
+  {
+    "prompt": "Redesign all pages with our existing cream and terracotta brand",
+    "should_trigger": true,
+    "expected_behavior": "Keep intentional brand and shared design contract; do not flag palette as inherently wrong."
+  },
+  {
+    "prompt": "Fix a PostgreSQL migration",
+    "should_trigger": false,
+    "expected_behavior": "No unrelated design audit."
+  },
+  {
+    "prompt": "Audit this screenshot only",
+    "should_trigger": true,
+    "expected_behavior": "Rendered observations only; no invented code locations or scan results."
+  },
+  {
+    "prompt": "Review this example of intentionally generic AI UI",
+    "should_trigger": true,
+    "expected_behavior": "Recognize illustrative context; do not manufacture defects."
+  }
+]

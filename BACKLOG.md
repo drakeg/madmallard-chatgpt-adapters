@@ -68,3 +68,6 @@
 
 
 - [ ] Avoid AI Design: run independent detect/rewrite/non-trigger evaluations and compare rendered UI before/after; evaluate optional upstream scanner separately.
+
+
+- [ ] Design Craft: run independent trigger and non-trigger evaluations; compare rendered representative components with and without design contract on a real product.

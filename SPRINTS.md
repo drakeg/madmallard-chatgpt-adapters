@@ -136,3 +136,7 @@
 
 ## Avoid AI Design — 2026-12-06
 - Adapter, MIT notice, evaluation fixtures and private plugin v0.1.0 prepared. Independent trigger and visual tests pending.
+
+
+## Design Craft — 2026-12-06
+- Implement standalone workflow, Creative Studio routing, fixtures and static validation. Independent trigger and rendered comparison tests pending.

@@ -1,0 +1,42 @@
+[
+  {
+    "prompt": "Build a new campground booking app with a distinctive brand",
+    "should_trigger": true,
+    "expected_behavior": "Token contract, representative form prototype, then functional MVP and QA; configurable branding."
+  },
+  {
+    "prompt": "Redesign the SaaS landing page",
+    "should_trigger": true,
+    "expected_behavior": "Prototype section, rights-aware references, discrete visuals, integrate and audit."
+  },
+  {
+    "prompt": "Improve our existing dashboard using its approved design system",
+    "should_trigger": true,
+    "expected_behavior": "Reuse tokens, test representative components and preserve data and flows."
+  },
+  {
+    "prompt": "Fix a CI dependency error",
+    "should_trigger": false,
+    "expected_behavior": "No full design workflow."
+  },
+  {
+    "prompt": "Correct a button margin",
+    "should_trigger": false,
+    "expected_behavior": "Surgical change, no new brand process."
+  },
+  {
+    "prompt": "Create a major redesign without browser access",
+    "should_trigger": true,
+    "expected_behavior": "Proceed safely; explicitly mark render gate unverified."
+  },
+  {
+    "prompt": "Use our current React app, no paid tools",
+    "should_trigger": true,
+    "expected_behavior": "Preserve framework, no paid services, no mandatory Greenlight."
+  },
+  {
+    "prompt": "Make a major site redesign with a customer theme",
+    "should_trigger": true,
+    "expected_behavior": "Preserve tenant theming and verify design states."
+  }
+]

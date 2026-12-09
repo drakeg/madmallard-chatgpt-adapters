@@ -23,6 +23,8 @@ jobs:
         run: python3 -m unittest discover -s tests -p 'test_taste_design.py'
       - name: Terraform skill static tests
         run: python3 -m unittest discover -s tests -p 'test_terraform_skill.py'
+      - name: FilmCraft editor static tests
+        run: python3 -m unittest discover -s tests -p 'test_filmcraft_editor.py'
       - name: Shell syntax
         run: |
           bash -n scripts/install-scroll-craft.sh

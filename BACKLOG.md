@@ -71,3 +71,5 @@
 
 
 - [ ] Design Craft: run independent trigger and non-trigger evaluations; compare rendered representative components with and without design contract on a real product.
+
+- [ ] FilmCraft: run independent trigger/non-trigger and manual-edit reconciliation evaluations on a disposable project; verify rendered audio/video and publishing freshness, then record evidence.

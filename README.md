@@ -63,3 +63,7 @@ This repository complements [Mad Mallard Repository Standards](https://github.co
 
 ### Design Craft
 [System-first frontend production](adapters/design-craft/ADAPTER.md), integrated into Creative Studio for substantial builds and redesigns.
+
+## Mad Mallard FilmCraft Editor
+
+[Adapter v0.5.0](adapters/filmcraft-editor/ADAPTER.md) · [Private ChatGPT plugin](https://chatgpt.com/plugins/plugins_6b160e2c71808191abd4f1faa3994d83). End-to-end video production and collaborative refinement preserving manual edits.

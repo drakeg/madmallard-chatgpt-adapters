@@ -140,3 +140,8 @@
 
 ## Design Craft — 2026-12-06
 - Implement standalone workflow, Creative Studio routing, fixtures and static validation. Independent trigger and rendered comparison tests pending.
+
+## FilmCraft editor v0.5.0 — 2026-12-09
+- [x] Synchronize production, audio/transition and collaborative reconciliation instructions and evaluation fixtures.
+- [x] Add static validation to CI.
+- [ ] Verify CI, private plugin parity and real manual-edit/refinement session.

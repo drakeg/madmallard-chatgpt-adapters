@@ -1,0 +1,27 @@
+{
+  "interface": {
+    "capabilities": [],
+    "category": "Developer Tools",
+    "defaultPrompt": "Build a YouTube-ready video from my footage folder, or refine my latest saved FilmCraft edit without undoing manual changes.",
+    "developerName": "Greg Drake",
+    "displayName": "Mad Mallard FilmCraft Editor",
+    "longDescription": "Collaboratively edit and reconcile manual timeline changes, polish graphics and audio, validate publishing exports, Shorts and archives.",
+    "shortDescription": "FilmCraft video editing and production"
+  },
+  "name": "mad-mallard-filmcraft-editor",
+  "version": "0.5.0",
+  "description": "Non-destructive collaborative FilmCraft editing and complete YouTube and Shorts production workflow.",
+  "author": {
+    "name": "Greg Drake"
+  },
+  "keywords": [
+    "FilmCraft",
+    "video editing",
+    "travel vlog",
+    "YouTube",
+    "TikTok",
+    "Shorts"
+  ],
+  "homepage": "https://github.com/drakeg/madmallard-chatgpt-adapters",
+  "skills": "./skills"
+}

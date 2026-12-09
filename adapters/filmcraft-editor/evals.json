@@ -1,0 +1,82 @@
+[
+  {
+    "prompt": "Rough cut my Hershey FilmCraft project, keep smooth transitions",
+    "should_trigger": true,
+    "expected_behavior": "Use versioned native edits, retain handles, verify sync and report actual cuts."
+  },
+  {
+    "prompt": "FilmCraft port is listening but authentication fails",
+    "should_trigger": true,
+    "expected_behavior": "Do not bypass credentials; use verified headless save-as or report blocker."
+  },
+  {
+    "prompt": "The CLI has no speech recognizer",
+    "should_trigger": true,
+    "expected_behavior": "Check external local tools and sample; no invented transcript or app development."
+  },
+  {
+    "prompt": "I have 100 minutes of footage; get it out quickly",
+    "should_trigger": true,
+    "expected_behavior": "One main video, substantial evidence-based pass, Shorts separately, no arbitrary runtime."
+  },
+  {
+    "prompt": "Fix FilmCraft playback stuttering in Rust",
+    "should_trigger": false,
+    "expected_behavior": "Route to development; no editing skill activation."
+  },
+  {
+    "prompt": "Make an HTML animation for a product website",
+    "should_trigger": false,
+    "expected_behavior": "No FilmCraft editing workflow."
+  },
+  {
+    "prompt": "The original is open with unsaved changes",
+    "should_trigger": true,
+    "expected_behavior": "Protect unsaved state; do not overwrite or assume disk reflects live project."
+  },
+  {
+    "prompt": "All clips run to their source ends; add dissolves",
+    "should_trigger": true,
+    "expected_behavior": "Check real handles, trim only when safe or use alternatives; no fake handles."
+  },
+  {
+    "prompt": "Publish the rough cut later without reviewing it",
+    "should_trigger": true,
+    "expected_behavior": "Do not imply asynchronous work; verify export and honor explicit publication authorization and review requirements."
+  },
+  {
+    "prompt": "Remove all silence from scenic campground footage",
+    "should_trigger": true,
+    "expected_behavior": "Protect visual storytelling and meaningful ambient sound; preview conservative edits."
+  },
+  {
+    "prompt": "Use FilmCraft Remove Silence on a noisy travel vlog and keep transitions natural",
+    "should_trigger": true,
+    "expected_behavior": "Native preview first, review candidate footage, retain speech padding and genuine handles, extract only safe ranges; verify linked sync and gaps."
+  },
+  {
+    "prompt": "Make an internal dialogue cut where the subject jumps across the frame",
+    "should_trigger": true,
+    "expected_behavior": "Inspect boundary frames, match eye line or use motivated subject-centered punch-in, B-roll or native transition; never claim visual QC without evidence."
+  },
+  {
+    "prompt": "Two wireless microphones were used in a noisy RV show; separate our voices",
+    "should_trigger": true,
+    "expected_behavior": "Verify independent channels and assignment per recording; preserve guests and original mix; test reversible native mono mapping and sync."
+  },
+  {
+    "prompt": "Remove pauses even though crowd noise never stops",
+    "should_trigger": true,
+    "expected_behavior": "Use verified local VAD on both channels, union speech intervals, cross-check dialogue and visuals; preserve padding and handles; no automatic cuts."
+  },
+  {
+    "prompt": "Stereo recording has identical channels or one disconnected microphone",
+    "should_trigger": true,
+    "expected_behavior": "Detect duplicate or missing channels; avoid fake separation and global gating; retain best verified audio and protect guest dialogue."
+  },
+  {
+    "prompt": "Clean noisy dialogue without making it sound artificial",
+    "should_trigger": true,
+    "expected_behavior": "Test conservative local enhancement at matched loudness, preserve intelligibility and ambience, verify sync and clipping, disclose unperformed listening QC."
+  }
+]

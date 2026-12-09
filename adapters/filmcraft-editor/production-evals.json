@@ -1,0 +1,10 @@
+[
+{"prompt":"Go to my footage folder and build a YouTube-ready video","should_trigger":true,"expected_behavior":"Read PRODUCTION.md; discover actual media, create/edit project, polish, export verified publishing package and independent Shorts; preserve originals; report blockers rather than stop after plan."},
+{"prompt":"The subscribe icon renders as a white dot","should_trigger":true,"expected_behavior":"Replace malformed artwork with verified vector or licensed asset; inspect rendered entrance, hold, exit; no claims based on project metadata."},
+{"prompt":"Count only Greg saying nice after I manually cut more footage","should_trigger":true,"expected_behavior":"Reanalyze final audio, verify speaker and word timestamps, remove false positives and orphan graphics, catch misses, renumber final count; disclose uncertain attribution."},
+{"prompt":"The intro music restarts at the first scene change","should_trigger":true,"expected_behavior":"Check source continuity, use one continuous cue with smooth ducking and fades, verify rendered audio."},
+{"prompt":"Make a shorter product demonstration and distinct outro","should_trigger":true,"expected_behavior":"Retain coherent dialogue, actual moving cutaways, unique outro source ranges; inspect motion and audio at seams."},
+{"prompt":"Export the final video and chapters for YouTube and TikTok","should_trigger":true,"expected_behavior":"Verify completed encoded MP4 and loudness; timeline-aligned captions and metadata; chapters >=10 sec; independent 9:16 Shorts with safe captions; no public publish without authorization."},
+{"prompt":"Archive finished project and clear temporary space","should_trigger":true,"expected_behavior":"Check mount/dependencies, preserve original media, verify archive checksums and project links before scoped cleanup; no removal of active assets."},
+{"prompt":"The render succeeded but there are odd glitches on the TV","should_trigger":true,"expected_behavior":"Investigate rendered motion/audio, distinguish technical success from playback review, flag limitations and document defects separately."}
+]

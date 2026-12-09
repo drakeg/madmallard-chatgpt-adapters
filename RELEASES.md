@@ -58,3 +58,6 @@ Version and tagged release will be recorded when verified. Do not claim a releas
 
 ## Design Craft v0.1.0 — 2026-12-06
 - Original system-first production workflow and Creative Studio integration; no external runtime dependency.
+
+## FilmCraft editor v0.5.0 — pending repository merge
+- Complete folder-to-video production workflow and collaborative latest-saved reconciliation, preservation of manual edits, graphics/audio repairs and publishing freshness. Behavioral evaluations pending; no software runtime bundled.

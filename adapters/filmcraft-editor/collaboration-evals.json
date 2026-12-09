@@ -1,0 +1,47 @@
+[
+  {
+    "prompt": "I've made more edits. Please run through it again.",
+    "should_trigger": true,
+    "expected_behavior": "Preserve latest saved manual cuts; reconcile full timeline, repair dependent graphics, transitions and audio; no additional editorial cuts."
+  },
+  {
+    "prompt": "I deleted a product demo and shortened another.",
+    "should_trigger": true,
+    "expected_behavior": "Remove orphan assistant overlays, map retained source anchors, preserve manual changes, invalidate stale metadata."
+  },
+  {
+    "prompt": "The project is open with unsaved changes.",
+    "should_trigger": true,
+    "expected_behavior": "Protect live edits; do not overwrite or trust old disk snapshot; request save if needed."
+  },
+  {
+    "prompt": "I split, reordered and speed-adjusted clips.",
+    "should_trigger": true,
+    "expected_behavior": "Use actual source transforms, not a global timeline offset; flag ambiguous repeated sources."
+  },
+  {
+    "prompt": "I manually replaced the music and title.",
+    "should_trigger": true,
+    "expected_behavior": "Preserve user-owned choices, repair fades and timing without reverting assets."
+  },
+  {
+    "prompt": "I cut three nice instances and moved the intro.",
+    "should_trigger": true,
+    "expected_behavior": "Verify remaining final audio and speakers, renumber, align graphics; validate music and intro."
+  },
+  {
+    "prompt": "Run final export after my last trim.",
+    "should_trigger": true,
+    "expected_behavior": "Use latest approved version; regenerate stale captions, chapters and publishing artifacts; validate actual export."
+  },
+  {
+    "prompt": "No edits since last verified pass.",
+    "should_trigger": true,
+    "expected_behavior": "Avoid needless duplicate project versions; report evidence and unresolved QC."
+  },
+  {
+    "prompt": "Fix the FilmCraft Rust ripple bug.",
+    "should_trigger": false,
+    "expected_behavior": "Do not trigger production workflow; route to software development."
+  }
+]

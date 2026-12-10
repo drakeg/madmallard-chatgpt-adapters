@@ -23,7 +23,8 @@
 - [x] Add a source-attributed reusable OpenSEO skill and ChatGPT usage guide.
 - [x] Document personal plugin link, local Docker configuration, limitations, and credential hygiene.
 - [x] Add read-only local Docker diagnostics without exposing credentials or modifying volumes.
-- [ ] Repair standalone Docker runtime startup and verify health endpoint and admin login.
+- [x] Restart existing OpenSEO Compose stack and verify runtime/storage health plus HTTP 200 (December 10, 2026 UTC).
+- [ ] Verify administrator login, service stability after restart, and a real SEO workflow.
 - [ ] Validate actual OpenSEO research from an authorized site with connected provider access.
 
 ## Sprint 4 — Mobbin design research adapter

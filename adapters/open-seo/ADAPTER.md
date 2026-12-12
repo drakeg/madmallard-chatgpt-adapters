@@ -31,7 +31,7 @@ bash scripts/diagnose-open-seo.sh "$HOME/Development/open-seo-local"
 
 You can override the port using `OPENSEO_PORT=8032`. The script checks only this Compose stack, shows the HTTP status and summarizes known error signatures without printing raw logs, API keys, or environment variables. It does not restart, pull, migrate, or delete containers. **A successful health check is not a substitute for verifying administrator login and an actual workflow.**
 
-**Verified local status (December 10, 2026, UTC):** After restarting the existing Compose stack with `docker compose up -d`, the init service reported `OpenSEO initialized and ready.`, the runtime and storage both reported healthy, and `http://127.0.0.1:8032/api/health` returned HTTP 200. The earlier lease self-fencing issue was not reproduced in this restart. **Administrator login, ongoing stability, and a real SEO data workflow are not yet verified.** Preserve all volumes and secrets when troubleshooting.
+**Verified local status (December 10, 2026, UTC):** After restarting the existing Compose stack with `docker compose up -d`, the init service reported `OpenSEO initialized and ready.`, the runtime and storage both reported healthy, and `http://127.0.0.1:8032/api/health` returned HTTP 200. The earlier startup failure, which involved runtime lease self-fencing, did not recur during this restart. **Administrator login, ongoing stability, and a real SEO data workflow are not yet verified.** Preserve all volumes and secrets when troubleshooting.
 
 ## Limitations
 
